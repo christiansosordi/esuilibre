@@ -1,0 +1,25 @@
+{
+  "name": "Équilibre — carnet de mieux-être",
+  "short_name": "Équilibre",
+  "description": "Un compagnon doux et concret pour prendre soin de votre équilibre.",
+  "lang": "fr-FR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f7f1",
+  "theme_color": "#5b8c6e",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,13 +1,13 @@
 {
   "name": "Équilibre — carnet de mieux-être",
   "short_name": "Équilibre",
-  "description": "Un compagnon doux et concret pour prendre soin de votre équilibre.",
+  "description": "Des idées gourmandes, ton budget du jour et de petits pas en douceur.",
   "lang": "fr-FR",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f8f7f1",
-  "theme_color": "#5b8c6e",
+  "background_color": "#fffaf2",
+  "theme_color": "#db865e",
   "icons": [
     {
       "src": "icon-192.png",

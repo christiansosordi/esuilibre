@@ -1,7 +1,7 @@
 {
   "name": "Équilibre — carnet de mieux-être",
   "short_name": "Équilibre",
-  "description": "Des idées gourmandes, ton budget du jour et de petits pas en douceur.",
+  "description": "Version 6 — Des idées gourmandes, ton budget du jour et de petits pas en douceur.",
   "lang": "fr-FR",
   "start_url": "./index.html",
   "scope": "./",
@@ -21,5 +21,6 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
-  ]
+  ],
+  "version": "6"
 }
